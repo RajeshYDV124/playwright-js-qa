@@ -21,3 +21,4 @@ const queue = ["TC-1","TC-2"];
 queue.push("TC-3");
 const next = queue.shift();
 console.log(next,queue);
+
