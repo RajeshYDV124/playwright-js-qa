@@ -1,9 +1,6 @@
 // const: value can't be replaced
 const name = "Rajesh";
 console.log(name);
-<<<<<<< HEAD
-
-=======
 
 // let: value can change
 let status = "Open";
@@ -31,7 +28,8 @@ var house = "Villa";
 // console.log(hoistedLet); // ❌ ReferenceError: Cannot access before initialization
 // let hoistedLet = "set later";
 
+// const with arrays: change contents ✅, replace the whole list ❌
+
 let list = ["AAA"];
 list.push("BBB");
 console.log(list);
->>>>>>> 8825dd3e82474bcbe41685a56b289d390b38a5d7

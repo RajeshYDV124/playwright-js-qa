@@ -39,7 +39,7 @@ console.log(bug.id);   // 14
 console.log("5"+5); //55
 console.log(5+5);   //10
 
-//const racket = Object.freeze({id : 11});
+//const racket = Object.freeze({id : 11}); //If you want the object fully locked, use Object.freeze():
 const racket = {id :15};
 racket.id =222;
 console.log(racket.id);
