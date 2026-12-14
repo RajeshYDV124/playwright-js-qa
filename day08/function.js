@@ -141,14 +141,20 @@
 
 //Write isEven(number) that returns true or false. Test it with 4 and 7.
 
+// function isEven(number) {
+//   if (number % 2 === 0){
+//     return true;
+//   } else {
+//     return false;
+//   }
+// }
+// console.log(isEven(4));   // true
+// console.log(isEven(7));   // false
+
 function isEven(number) {
-  if (number % 2 === 0){
-    return true;
-  } else {
-    return false;
-  }
+  return number % 2 === 0;
 }
-console.log(isEven(4));   // true
-console.log(isEven(7));   // false
+console.log(isEven(4));
+console.log(isEven(7));
 
 
