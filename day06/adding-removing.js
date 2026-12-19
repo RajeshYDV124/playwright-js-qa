@@ -37,3 +37,4 @@ console.log(newPillow.join(", ")); // Pillow2, Pillow3
 // 5. Joining into text: join()
 
 console.log(pillow.join(", ")); // Pillow1, Pillow2, Pillow3, Pillow4
+

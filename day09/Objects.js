@@ -30,3 +30,5 @@ bug.assignee = "Rajesh"; // add a new key
 delete bug.isOpen;  // remove a key
 
 console.log(bug); // { id: 101, title: 'Checkout fails on Safari', severity: 'Critical', assignee: 'Rajesh' }
+
+
